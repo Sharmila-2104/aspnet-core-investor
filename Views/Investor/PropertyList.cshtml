@@ -1,0 +1,121 @@
+﻿@model IEnumerable<MindReadersPrime.Models.Property>
+
+@{
+    ViewData["Title"] = "Investors Property";
+}
+
+<h1>Investors Property</h1>
+<div><span><b>Name : </b>@ViewBag.Inv.I_Na</span></div>
+<div><span><b>Code : </b>@ViewBag.Inv.I_Co</span></div>
+<div><span><b>Mobile Number : </b>@ViewBag.Inv.I_Mob</span></div>
+<div><span><b>Email : </b>@ViewBag.Inv.I_Ema</span></div>
+<div><span><b>Aadhar Number : </b>@ViewBag.Inv.I_Adh</span></div>
+<p>
+    <a class="btn btn-sm btn-success" asp-action="PropertyAdd" asp-all-route-data="@(new Dictionary<String,String>{{"INo",ViewBag.INo.ToString()}})">Add New</a>
+    <a asp-action="InvesList" class="btn btn-sm btn-dark">Back</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr class="table-primary">
+            <th>
+                @Html.DisplayNameFor(model => model.P_P_No)
+            </th>
+            
+            <th>
+                @Html.DisplayNameFor(model => model.P_T_No)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.P_DaI)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.P_AmI)
+            </th>
+            
+            <th>
+                @Html.DisplayNameFor(model => model.P_Ins)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.P_Amo)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.P_Tds)
+            </th>
+
+            <th>
+                @Html.DisplayNameFor(model => model.P_Tot)
+            </th>
+            <th>
+                Status
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+
+            <td>
+                @Html.DisplayFor(modelItem => item.P_P_No)
+            </td>
+
+            <td>
+                @Html.DisplayFor(modelItem => item.P_T_No)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.P_DaI)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.P_AmI)
+            </td>
+
+            <td>
+                @Html.DisplayFor(modelItem => item.P_Ins)
+            </td>
+
+             <td>
+                @Html.DisplayFor(modelItem => item.P_Amo)
+            </td>
+
+            <td>
+                @Html.DisplayFor(modelItem => item.P_Tds)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.P_Tot)
+            </td>
+
+                <td>
+                    @if (@item.P_AT == 1)
+                    {
+                        <span class="text-success">Active</span>
+                    }
+                    else
+                    {
+                        <span class="text-danger">Disabled</span>
+
+                    }
+
+                </td>
+                <td>
+                    <form asp-action="PropertyList">
+                        <input name="P_No" id="P_No" value="@item.P_No" type="hidden" />
+                        <input type="submit" value="Delete" name="Mode" class="btn btn-sm  btn-danger" onclick="return confirm('Are you Sure you want to Delete')" />
+                        @if (@item.P_AT == 1)
+                        {
+                            <input type="submit" value="Disable" name="Mode" class="btn btn-sm btn-warning" onclick="return confirm('Are you Sure you want to Disable')" />
+                        }
+
+                        else
+                        {
+                            <input type="submit" value="Active" name="Mode" class="btn btn-sm  btn-success" onclick="return confirm('Are you sure you want to Active')" />
+                        }
+                        <a class="btn btn-sm btn-success" asp-action="PropertyEdit" asp-all-route-data="@(new Dictionary<String,String>{{"No",item.P_No.ToString()},{"INo",ViewBag.INo.ToString()}})">Edit</a>
+                    </form>
+                </td>
+        </tr>
+}
+    </tbody>
+</table>

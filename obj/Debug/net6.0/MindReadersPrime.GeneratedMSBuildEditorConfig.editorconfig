@@ -1,0 +1,153 @@
+is_global = true
+build_property.TargetFramework = net6.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = MindReadersPrime
+build_property.RootNamespace = MindReadersPrime
+build_property.ProjectDir = D:\Sharmila\Old\Out Studies project\Mind Reader\Investors\MindReadersPrime\MindReadersPrime\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 6.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\Sharmila\Old\Out Studies project\Mind Reader\Investors\MindReadersPrime\MindReadersPrime
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 6.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Backoffice/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFja29mZmljZVxEYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Backoffice/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFja29mZmljZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Backoffice/Password.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFja29mZmljZVxQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Backoffice/SideMenu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFja29mZmljZVxTaWRlTWVudS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Investor/InvesAdd.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZXN0b3JcSW52ZXNBZGQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Investor/InvesEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZXN0b3JcSW52ZXNFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Investor/InvesList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZXN0b3JcSW52ZXNMaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Investor/LogEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZXN0b3JcTG9nRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Investor/PropertyAdd.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZXN0b3JcUHJvcGVydHlBZGQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Investor/PropertyEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZXN0b3JcUHJvcGVydHlFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Investor/PropertyList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW52ZXN0b3JcUHJvcGVydHlMaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Manager/ManageAdd.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFuYWdlclxNYW5hZ2VBZGQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Manager/ManageEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFuYWdlclxNYW5hZ2VFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Manager/ManageList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFuYWdlclxNYW5hZ2VMaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Master/SouAdd.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFzdGVyXFNvdUFkZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Master/SouEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFzdGVyXFNvdUVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Master/SouList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFzdGVyXFNvdUxpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Master/TenAdd.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFzdGVyXFRlbkFkZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Master/TenEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFzdGVyXFRlbkVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Master/TenList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFzdGVyXFRlbkxpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Project/ProAdd.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdFxQcm9BZGQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Project/ProEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdFxQcm9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Project/ProList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdFxQcm9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/SubSource/SubAdd.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3ViU291cmNlXFN1YkFkZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/SubSource/SubEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3ViU291cmNlXFN1YkVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/SubSource/SubList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3ViU291cmNlXFN1Ykxpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Sharmila/Old/Out Studies project/Mind Reader/Investors/MindReadersPrime/MindReadersPrime/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-h4j9ifqou4

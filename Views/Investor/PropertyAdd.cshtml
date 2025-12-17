@@ -1,0 +1,69 @@
+﻿@model MindReadersPrime.Models.Property
+
+@{
+    ViewData["Title"] = "Property Add";
+}
+
+<h1>Property Add</h1>
+
+<h4>Property</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="PropertyAdd">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <input asp-for="P_No" type="hidden" class="form-control" />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="P_P_No" class="control-label"></label>
+                <select asp-for="P_P_No" class="form-control" asp-items="ViewBag.Project" ></select>
+                <span asp-validation-for="P_P_No" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_T_No" class="control-label"></label>
+                <select asp-for="P_T_No" class="form-control" asp-items="ViewBag.Tenure" ></select>
+                <span asp-validation-for="P_T_No" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_DaI" class="control-label"></label>
+                <input asp-for="P_DaI" class="form-control" />
+                <span asp-validation-for="P_DaI" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_AmI" class="control-label"></label>
+                <input asp-for="P_AmI" class="form-control" />
+                <span asp-validation-for="P_AmI" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_Ins" class="control-label"></label>
+                <input asp-for="P_Ins" class="form-control" />
+                <span asp-validation-for="P_Ins" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_Amo" class="control-label"></label>
+                <input asp-for="P_Amo" class="form-control" />
+                <span asp-validation-for="P_Amo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_Tds" class="control-label"></label>
+                <input asp-for="P_Tds" class="form-control" />
+                <span asp-validation-for="P_Tds" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_Tot" class="control-label"></label>
+                <input asp-for="P_Tot" class="form-control" />
+                <span asp-validation-for="P_Tot" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+                <a asp-action="PropertyList" class="btn  btn-dark" asp-all-route-data="@(new Dictionary<String,String>{{"INo",ViewBag.INo.ToString()}})">Back</a>
+            </div>
+
+        </form>
+    </div>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

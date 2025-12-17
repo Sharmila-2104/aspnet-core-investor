@@ -1,0 +1,114 @@
+﻿@model IEnumerable<MindReadersprime.Models.Project>
+
+@{
+    ViewData["Title"] = "ProList";
+}
+
+<h1>Project List</h1>
+
+<p>
+    <a asp-action="ProAdd" class="btn-sm btn-primary">Add New</a>
+    
+</p>
+<table class="table table-bordered">
+    <thead>
+        <tr class="table-primary">
+            <th>
+                @Html.DisplayNameFor(model => model.P_Na)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.P_Loc)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.P_Typ)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.P_BAre)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.P_PAre)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.P_Unit)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.P_Fa)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.P_LDa)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.P_IFu)
+            </th>
+            <th> 
+                Status
+            </th>
+         
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            
+            <td>
+                @Html.DisplayFor(modelItem => item.P_Na)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.P_Loc)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.P_Typ)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.P_BAre)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.P_PAre)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.P_Unit)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.P_Fa)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.P_LDa)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.P_IFu)
+            </td>
+            <td>
+                    @if (@item.P_AT == 1)
+                    {
+                        <span class="text-success">Active</span>
+                    }
+                    else
+                    {
+                        <span class="text-danger">Disabled</span>
+
+                    }
+            </td>
+           
+            <td>
+                 <form asp-action="ProList">
+                        <a class="btn btn-sm btn-success" asp-action="ProEdit" asp-all-route-data="@(new Dictionary<String,String> { { "No", item.P_No.ToString() } })">Edit</a>
+                        <input name="P_No" id="P_No" value="@item.P_No" type="hidden" />
+                        <input type="submit" value="Delete" name="Mode" class="btn btn-sm  btn-danger" onclick="return confirm('Are you Sure you want to Delete')" />
+                        @if (@item.P_AT == 1)
+                        {
+                            <input type="submit" value="Disable" name="Mode" class="btn btn-sm btn-warning" onlick="return confirm('Are you Sure you want to Disable')" />
+                        }
+
+                        else
+                        {
+                            <input type="submit" value="Active" name="Mode" class="btn btn-sm  btn-success" onlick="return confirm('Are you sure you want to Active')" />
+                        }
+                        
+                 </form>
+             
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

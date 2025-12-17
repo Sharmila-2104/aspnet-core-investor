@@ -1,0 +1,82 @@
+﻿@model MindReadersprime.Models.Project
+
+@{
+    ViewData["Title"] = "ProEdit";
+}
+
+<h1>Project Edit</h1>
+
+<h4>Project</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="ProEdit" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <input asp-for="P_No" type="hidden" />
+            </div>
+            
+            <div class="form-group">
+                <label asp-for="P_Na" class="control-label"></label>
+                <input asp-for="P_Na" class="form-control" />
+                <span asp-validation-for="P_Na" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_Loc" class="control-label"></label>
+                <input asp-for="P_Loc" class="form-control" />
+                <span asp-validation-for="P_Loc" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_Typ" class="control-label"></label>
+                <input asp-for="P_Typ" class="form-control" />
+                <span asp-validation-for="P_Typ" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_BAre" class="control-label"></label>
+                <input asp-for="P_BAre" class="form-control" />
+                <span asp-validation-for="P_BAre" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_PAre" class="control-label"></label>
+                <input asp-for="P_PAre" class="form-control" />
+                <span asp-validation-for="P_PAre" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_Unit" class="control-label"></label>
+                <input asp-for="P_Unit" class="form-control" />
+                <span asp-validation-for="P_Unit" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_Fa" class="control-label"></label>
+                <input asp-for="P_Fa" class="form-control" />
+                <span asp-validation-for="P_Fa" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_LDa" class="control-label"></label>
+                <input asp-for="P_LDa" class="form-control" />
+                <span asp-validation-for="P_LDa" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_IFu" class="control-label"></label>
+                <input asp-for="P_IFu" class="form-control" />
+                <span asp-validation-for="P_IFu" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="P_Im" class="control-label"></label>
+                <input asp-for="P_Im" class="form-control" />
+                <input asp-for="P_Img" class="form-control" value="@Model.P_Img" type="hidden" />
+                <img src="~/@Model.P_Img" class="img-responsive" alt="@ViewData["Title"]" />
+                <span asp-validation-for="P_Im" class="text-danger"></span>
+            </div>
+          
+            <div class="form-group">
+                <input type="submit" value="Update" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

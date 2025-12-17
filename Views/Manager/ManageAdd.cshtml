@@ -1,0 +1,55 @@
+﻿@model MindReadersPrime.Models.Manager
+
+@{
+    ViewData["Title"] = "ManageAdd";
+}
+
+<h1>Manager Add</h1>
+
+<h4>Manager</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="ManageAdd">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <input asp-for="M_No" type="hidden" />
+            </div>
+
+            <div class="form-group">
+                <input asp-for="M_No" type="hidden" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="M_Na" class="control-label"></label>
+                <input asp-for="M_Na" class="form-control" />
+                <span asp-validation-for="M_Na" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="M_Ema" class="control-label"></label>
+                <input asp-for="M_Ema" class="form-control" />
+                <span asp-validation-for="M_Ema" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="M_Mob" class="control-label"></label>
+                <input asp-for="M_Mob" class="form-control" />
+                <span asp-validation-for="M_Mob" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="M_Add" class="control-label"></label>
+                <input asp-for="M_Add" class="form-control" />
+                <span asp-validation-for="M_Add" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+                <a asp-action="ManageList" class="btn  btn-dark">Back</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

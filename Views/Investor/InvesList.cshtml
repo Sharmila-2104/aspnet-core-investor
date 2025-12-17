@@ -1,0 +1,86 @@
+﻿@model IEnumerable<MindReadersPrime.Models.Investor>
+
+@{
+    ViewData["Title"] = "InvesList";
+}
+
+<h1>Investor List</h1>
+
+<p>
+    <a asp-action="InvesAdd" class="btn btn-primary">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.I_Na)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.I_Co)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.I_Mob)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.I_Ema)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.I_Adh)
+            </th>
+            <th>
+                Status
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.I_Na)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.I_Co)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.I_Mob)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.I_Ema)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.I_Adh)
+            </td>
+                <td>
+                    @if (@item.I_AT == 1)
+                    {
+                        <span class="text-success">Active</span>
+                    }
+                    else
+                    {
+                        <span class="text-danger">Disabled</span>
+
+                    }
+
+                </td>
+            <td>
+                    <form asp-action="InvesList">
+                        <a class="btn btn-sm btn-success" asp-action="InvesEdit" asp-all-route-data="@(new Dictionary<String,String> { { "No", item.I_No.ToString() } })">Edit</a>
+                        <input name="I_No" id="I_No" value="@item.I_No" type="hidden" />
+                        <input type="submit" value="Delete" name="Mode" class="btn btn-sm  btn-danger" onclick="return confirm('Are you Sure you want to Delete')" />
+                        @if (@item.I_AT == 1)
+                        {
+                            <input type="submit" value="Disable" name="Mode" class="btn btn-sm btn-warning" onlick="return confirm('Are you Sure you want to Disable')" />
+                        }
+
+                        else
+                        {
+                            <input type="submit" value="Active" name="Mode" class="btn btn-sm  btn-success" onlick="return confirm('Are you sure you want to Active')" />
+                        }
+                        <a class="btn btn-sm btn-success" asp-action="LogEdit" asp-all-route-data="@(new Dictionary<String,String>{{"No",item.I_No.ToString()}})">Login Edit</a>
+                    </form>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

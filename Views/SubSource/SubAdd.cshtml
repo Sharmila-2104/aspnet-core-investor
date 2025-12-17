@@ -1,0 +1,37 @@
+﻿@model MindReadersPrime.Models.SubSource
+
+@{
+    ViewData["Title"] = "SubAdd";
+}
+
+<h1>SubSource Add</h1>
+
+<h4>SubSource</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="SubAdd">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <input asp-for="S_No" type="hidden" />
+            </div>
+            
+            <div class="form-group">
+                <label asp-for="S_Na" class="control-label"></label>
+                <input asp-for="S_Na" class="form-control" />
+                <span asp-validation-for="S_Na" class="text-danger"></span>
+            </div>
+           
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+                <a asp-action="SubList" class="btn  btn-dark">Back</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

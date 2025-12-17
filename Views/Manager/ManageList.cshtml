@@ -1,0 +1,76 @@
+﻿@model IEnumerable<MindReadersPrime.Models.Manager>
+
+@{
+    ViewData["Title"] = "ManageList";
+}
+
+<h1>Manager List</h1>
+
+<p>
+    <a asp-action="ManageAdd" class="btn btn-primary">Create New</a>
+    
+</p>
+<table class="table border">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.M_Na)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.M_Ema)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.M_Mob)
+            </th>
+            <th>
+                Status
+            </th>
+            
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.M_Na)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.M_Ema)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.M_Mob)
+            </td>
+            <td>
+                    @if (@item.M_AT == 1)
+                    {
+                        <span class="text-success">Active</span>
+                    }
+                    else
+                    {
+                        <span class="text-danger">Disabled</span>
+
+                    }
+            </td>
+            
+            <td>
+                 <form asp-action="ManageList">
+                        <a class="btn btn-sm btn-success" asp-action="ManageEdit" asp-all-route-data="@(new Dictionary<String,String> { { "No", item.M_No.ToString() } })">Edit</a>
+                        <input name="M_No" id="M_No" value="@item.M_No" type="hidden" />
+                        <input type="submit" value="Delete" name="Mode" class="btn btn-sm  btn-danger" onclick="return confirm('Are you Sure you want to Delete')" />
+                        @if (@item.M_AT == 1)
+                        {
+                            <input type="submit" value="Disable" name="Mode" class="btn btn-sm btn-warning" onlick="return confirm('Are you Sure you want to Disable')" />
+                        }
+
+                        else
+                        {
+                            <input type="submit" value="Active" name="Mode" class="btn btn-sm  btn-success" onlick="return confirm('Are you sure you want to Active')" />
+                        }
+                 </form>
+
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,44 @@
+﻿@model MindReadersPrime.Models.Tenure
+
+@{
+    ViewData["Title"] = "TenEdit";
+}
+
+<h1>Tenure Edit</h1>
+
+<h4>Tenure</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="TenEdit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <input asp-for="T_No" type="hidden" />
+            </div>
+           
+            <div class="form-group">
+                <label asp-for="T_Na" class="control-label"></label>
+                <input asp-for="T_Na" class="form-control" />
+                <span asp-validation-for="T_Na" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="T_Tem" class="control-label"></label>
+                <input asp-for="T_Tem" class="form-control" />
+                <span asp-validation-for="T_Tem" class="text-danger"></span>
+            </div>
+           
+            <div class="form-group">
+                <input type="submit" value="Update" class="btn btn-primary" />
+                <a asp-action="TenList" class="btn  btn-dark">Back</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@* <div>
+    <a asp-action="Index">Back to List</a>
+</div>
+ *@
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

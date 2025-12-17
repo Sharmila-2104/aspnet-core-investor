@@ -1,0 +1,93 @@
+﻿@model MindReadersPrime.Models.Investor
+
+@{
+    ViewData["Title"] = "InvesEdit";
+}
+
+<h1>Investor Edit</h1>
+
+<h4>Investor</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="InvesEdit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <input asp-for="I_No" type="hidden" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="I_Na" class="control-label"></label>
+                <input asp-for="I_Na" class="form-control" />
+                <span asp-validation-for="I_Na" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="I_Co" class="control-label"></label>
+                <input asp-for="I_Co" class="form-control" />
+                <span asp-validation-for="I_Co" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="I_Mob" class="control-label"></label>
+                <input asp-for="I_Mob" class="form-control" />
+                <span asp-validation-for="I_Mob" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="I_Ema" class="control-label"></label>
+                <input asp-for="I_Ema" class="form-control" />
+                <span asp-validation-for="I_Ema" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="I_Adh" class="control-label"></label>
+                <input asp-for="I_Adh" class="form-control" />
+                <span asp-validation-for="I_Adh" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="I_Pan" class="control-label"></label>
+                <input asp-for="I_Pan" class="form-control" />
+                <span asp-validation-for="I_Pan" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="I_Occ" class="control-label"></label>
+                <input asp-for="I_Occ" class="form-control" />
+                <span asp-validation-for="I_Occ" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="I_CNa" class="control-label"></label>
+                <input asp-for="I_CNa" class="form-control" />
+                <span asp-validation-for="I_CNa" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="I_Sal" class="control-label"></label>
+                <input asp-for="I_Sal" class="form-control" />
+                <span asp-validation-for="I_Sal" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="I_Enr" class="control-label"></label>
+                <input asp-for="I_Enr" class="form-control" />
+                <span asp-validation-for="I_Enr" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="I_S_No" class="control-label"></label>
+                <select asp-for="I_S_No" class="form-control" asp-items="ViewBag.Mode"></select>
+                <span asp-validation-for="I_S_No" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="I_M_No" class="control-label"></label>
+                <select asp-for="I_M_No" class="form-control" asp-items="ViewBag.Manager"></select>
+                <span asp-validation-for="I_M_No" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group">
+                <input type="submit" value="Update" class="btn btn-primary" />
+                <a asp-action="InvesList" class="btn  btn-dark">Back</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="InvesList">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
